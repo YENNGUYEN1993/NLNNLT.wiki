@@ -1,0 +1,11 @@
+
+PHẦN 1: GIỚI THIỆU NGÔN NGỮ R
+
+1. Tổng quan về ngôn ngữ R
+Năm 1996, trong một bài báo về tính toán thống kê, hai nhà thống kê học Ross Ihaka và Robert Gentleman thuộc Trường đại học Auckland, New Zealand phác hoạ một ngôn ngữ mới cho phân tích thống kê mà họ đặt tên là R. Sáng kiến này được rất nhiều nhà thống kê học trên thế giới tán thành và tham gia vào việc phát triển R.
+Cho đến nay càng ngày càng có nhiều nhà thống kê học, toán học, nghiên cứu trong mọi lĩnh vực đã chuyển sang sử dụng R để phân tích dữ liệu khoa học.Trên toàn cầu đã có một mạng lưới hàng triệu người sử dụng R.
+R là một phần mềm sử dụng cho phân tích thống kê và vẽ biểu đồ. Thật ra, về bản chất, R là ngôn ngữ máy tính đa năng, có thể sử dụng cho nhiều mục tiêu khác nhau, từ tính toán đơn giản, toán học giải trí, tính toán ma trận (matrix), đến các phân tích thống kê phức tạp. Vì là một ngôn ngữ, cho nên người ta có thể sử dụng R để phát triển thành các gói phần mềm chuyên môn (package) cho một vấn đề tính toán cá biệt.
+R rất dễ học và có thể phát triển nhanh các ứng dụng khai mỏ dữ liệu
+trong thời gian ngắn nhờ nhiều công cụ tích hợp sẵn dùng như khả năng lập
+trình, kiểu dữ liệu phong phú, các hàm thống kê, giải thuật học tự động và các
+giao diện truy vấn dữ liệu, hiển thị dữ liệu.
