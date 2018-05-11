@@ -1,0 +1,20 @@
+Đọc hình ảnh gốc
+tạo toán tử cấu trúc
+xử lý mở rộng hình thái
+xử lý ăn mòn hình thái
+phân cực xử lý hình ảnh đã hoàn thành xử lý và nhân hình ảnh gốc
+lấy hình ảnh đã hoàn thành
+
+Figure 1 : Biểu đồ lưu lượng hình ảnh
+
+Phân đoạn chuỗi hình ảnh CT của gan
+Trong bài báo này, chúng tôi nghiên cứu phân đoạn chuỗi hình ảnh gan dựa trên vùng phân đoạn hình ảnh đơn gan và sử dụng hình thái ăn mòn của hình ảnh nhị phân và tương quan của các hình ảnh lân cận nhận ra phân đoạn cho toàn bộ hình ảnh chuỗi nhóm.
+Một phân đoạn duy nhất chủ yếu sử dụng thuật toán phát triển vùng. Thuật toán tạo thành vùng bằng cách tập hợp các pixel với một điểm tương đồng nhất định [11]. Lúc đầu tìm thấy một hoặc nhiều điểm hạt giống trong khu vực cần phân đoạn, sau đó mở rộng đến xung quanh thông qua các điểm hạt giống và hợp nhất điểm đáp ứng các điều kiện. Và lấy điểm mới sáp nhập làm điểm ảnh mới và tiếp tục phát triển xung quanh cho đến khi không có nhiều pixel hơn đáp ứng các điều kiện ràng buộc có thể được bao gồm [12]. Trong quy tắc tăng trưởng của thuật toán phát triển vùng, nói chung nó chủ yếu phụ thuộc vào hai tham số: độ xám trung bình và độ lệch chuẩn [13]. Bài viết này sử dụng công thức (1) như một điều kiện ràng buộc:
+  (1)
+Trong số đó:
+m là độ xám trung bình cục bộ và là giá trị trung bình của tất cả các điểm ảnh trong vùng mở rộng, 
+điểm s, là độ lệch chuẩn cho vùng đích, 
+λ là tham số có thể điều chỉnh và được sử dụng để kiểm soát tính đồng nhất của 
+Ngưỡng tương tự giữa các pixel và tham gia các pixel lân cận gặp công thức vào vùng hạt giống
+
+Sự tương quan của hình ảnh liền kề cho thấy trung bình thang độ xám của hình ảnh lân cận phần gan giống nhau và phương sai gần nhau, và kích thước và vị trí của gan tương tự [14], vì vậy chúng tôi có thể sử dụng dữ liệu của hình ảnh được phân đoạn trước đó làm tham số phân đoạn của thuật toán phát triển vùng tiếp theo [15]. Đồng thời, chúng tôi có thể sử dụng mở rộng và ăn mòn để ngăn chặn hiệu quả hình ảnh trên phân đoạn và theo hiện tượng phân đoạn. Trong quá trình egmentation, vì sự lưu loát của các điểm tiếng ồn, hình ảnh có thể tách ra các phụ tùng thay thế hoặc ít phân khúc của khu vực gan. Do các vùng hình ảnh lân cận tương tự như vậy, chúng ta có thể sử dụng hình ảnh phân đoạn phía trước để xác định phạm vi gần đúng bằng cách mở rộng, do đó loại bỏ phần dưới phân đoạn. Do lấy hình ảnh phân đoạn cũ sau khi ăn mòn như hạt giống của điểm tiếp theo, những điểm hạt giống này, trên thực tế, đã bao gồm phần lớn diện tích gan. Một mặt, số điểm hạt giống có thể tăng độ chính xác của phân khúc, mặt khác, như một điểm hạt giống, hầu hết phạm vi gan của hình ảnh đã được phân đoạn, do đó nó làm giảm đáng kể hiện tượng phân đoạn dưới. Để làm cho hiệu ứng phân đoạn hình ảnh chuỗi tốt nhất, trước tiên, chọn hình ảnh có diện tích lớn nhất mà khu vực gan chiếm toàn bộ bụng (thường là hình ảnh có số sê-ri ở giữa) để phân đoạn. Tự thực hiện việc sửa chữa và điền hình ảnh của hình ảnh được phân đoạn, và sau đó tiến hành mở rộng và xử lý ăn mòn về các kết quả phân đoạn. Sau khi khu vực gan tiến hành ăn mòn nhiều lần, chúng tôi lấy nó làm điểm hạt của phân đoạn hình ảnh tiếp theo (càng có nhiều điểm hạt, hiệu ứng phân đoạn càng tốt, tốc độ phân đoạn càng nhanh), sau đó tiến hành phân đoạn hình ảnh liền kề. Sau khi khu vực gan tiến hành nhiều lần mở rộng, là phạm vi lớn nhất trong hình ảnh tiếp theo, và kết hợp thiết lập với kết quả phân đoạn và loại bỏ phần quá phân đoạn. Sau khi kết thúc phân đoạn như vậy, sau đó lặp lại quy trình trên, cho đến khi phân đoạn đến hình ảnh đầu tiên hoặc hình ảnh cuối cùng hoặc kết thúc cho đến khi kết quả phân đoạn nhỏ hơn một phạm vi nhất định. Điều này hoàn thành toàn bộ phân đoạn nhóm của hình ảnh gan. Biểu đồ dòng chảy của phân đoạn chuỗi được thể hiện trong hình 2:
