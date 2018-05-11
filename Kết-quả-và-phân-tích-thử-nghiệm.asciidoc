@@ -1,0 +1,24 @@
+Chọn hình ảnh với diện tích lớn nhất mà khu vực gan chiếm toàn bộ bụng
+Phân đoạn hình ảnh đơn gan (tham số phân đoạn lưu trữ)
+Sửa chữa kết quả phân đoạn theo cách thủ công
+Đường viền kết quả phân đoạn co lại, sau đó nhận tập hợp hạt giống
+Đối với Hình ảnh tiếp theo, hãy tiến hành phân đoạn phát triển theo vùng và sau đó điền vào
+Cho dù đó là hình ảnh đầu tiên hoặc cuối cùng
+Kết thúc
+
+Hình 2 Biểu đồ lưu lượng của phân đoạn chuỗi gan
+(a) Hình ảnh gốc
+(b) Hình ảnh phân đoạn
+(c) Mở rộng sau khi phân đoạn
+(d) Mở rộng đầu tiên sau đó ăn mòn
+Hình 3 Hình ảnh gốc và hình ảnh phân đoạn và so sánh hình ảnh sau khi mở rộng và xử lý ăn mòn với hình ảnh phân đoạn Chúng tôi nhận được Hình 3- (b) sau khi phân đoạn hình ảnh gốc 3- (a) theo thuật toán phát triển vùng. Chúng ta có thể thấy rõ rằng có một lượng lớn "rỗng" trong hình 3 (b).
+Chúng tôi nhận được Hình 3- (c) sau khi xử lý mở rộng của hình ảnh nhị phân. Nó có hiệu quả lấp đầy "trống rỗng" trong khu vực gan. Nhưng vì hoạt động mở rộng, tồn tại vấn đề mở rộng cạnh, làm cho đường viền của vùng gan không chính xác. Chúng tôi nhận được Figure3- (d) sau sự ăn mòn của hình ảnh mở rộng. Từ hình 3- (d), chúng ta có thể thấy rõ rằng "trống" trong hình ảnh gốc được điền đầy đủ, nhưng cạnh hình ảnh không được kéo dài. Thông qua việc mở rộng đầu tiên sau đó phương pháp ăn mòn của hình ảnh ban đầu, chúng tôi không chỉ có thể điền vào "trống" trong hình ảnh ban đầu, nhưng cũng có thể tránh việc mở rộng các phác thảo cạnh hình ảnh, đạt hiệu quả hoàn hảo.
+ 
+(a) Hình ảnh gốc
+(b) Trên hình ảnh phân đoạn
+(c) Kết quả phân đoạn cuối cùng
+Hình 4 Hình ảnh gốc và phân đoạn quá mức và so sánh kết quả phân đoạn cuối cùng
+Chúng tôi nhận được hình 4 - (b) sau khi phân đoạn hình ảnh gốc 4 - (a) theo thuật toán phát triển vùng. Chúng ta rõ ràng có thể thấy rằng hình ảnh tạo ra hiện tượng quá phân đoạn bị ảnh hưởng bởi tiếng ồn. Hình 4- (c) ngăn chặn hiệu quả các hiện tượng phân đoạn quá mức và điền vào "rỗng" bằng cách mở rộng và ăn mòn.
+ 	Nghiên cứu này cũng sử dụng thêm cửa sổ, bộ lọc dị hướng thích ứng và thuật toán phân đoạn hình ảnh phát triển theo vùng dựa trên RBF-CI, và mở rộng và ăn mòn. Nghiên cứu này nhận ra phân đoạn chuỗi hình ảnh của gan dựa trên thuật toán phát triển vùng được cải thiện. Hình 5 là kết quả phân đoạn của một nhóm chuỗi ảnh CT của gan.
+ 
+Hình 5 Phân đoạn chuỗi hình ảnh gan
