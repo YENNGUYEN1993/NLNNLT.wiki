@@ -1,0 +1,6 @@
+Hội nghị quốc tế lần thứ 5 về vật liệu và công nghệ tiên tiến (AEMT 2015)
+
+Từ khóa: Chụp ảnh gan; Phương pháp phát triển vùng; Mở rộng và xói mòn; Hình ảnh phân đoạn gan
+
+Trừu tượng.
+Dựa trên sự tương quan liên tục của hình ảnh CT của gan, trong bài viết này, dựa trên hình thái và sự ăn mòn rộng rãi, chúng tôi đề xuất một phương pháp phân đoạn hình ảnh CT dựa trên thuật toán phát triển vùng. Tiền xử lý tiền xử lý tiền xử lý [1], và sau đó một hình ảnh được chọn, và thuật toán phát triển vùng được áp dụng để xác định phân mảnh nhu mô. Chúng tôi áp dụng việc mở rộng và ăn mòn để xử lý các kết quả phân đoạn. Sau đó, chúng tôi lấy nó làm nơi sinh sản của bức tranh tiếp theo. Cuối cùng, chúng tôi đã hoàn thành tất cả các phân đoạn hình ảnh CT của gan. Kết quả thử nghiệm cho thấy rằng phương pháp này có hiệu quả có thể tiến hành các phân đoạn của hình ảnh chuỗi gan, và điền vào các phân đoạn sau của chuỗi rỗng, làm giảm đáng kể tương tác của người dùng.
