@@ -1,0 +1,7 @@
+Mở rộng và ăn mòn
+Trong phương pháp tính toán hình thái học, mở rộng và biến đổi ăn mòn là hoạt động phổ biến nhất [7]. Chúng được xây dựng trong nền tảng của tổng hợp Minkowski tổng hợp và sự khác biệt, và nó là nền tảng của tất cả các biến đổi hình thái phức tạp [8]. Trong bài báo này, theo đặc điểm của hình ảnh gan, và để tránh tình trạng mở rộng quá mức khi hình ảnh màu xám mở rộng. Chúng ta chọn toán tử cấu trúc phẳng vuông [9], và chiều dài là 3, và ma trận toán tử như sau:
+1 1 1
+1 1 1
+1 1 1
+Thông qua nhà điều hành cấu trúc 3 * 3 ở trên, tiến hành xử lý mở rộng cho hình ảnh. Lấy giá trị tối đa của các giá trị pixel của tất cả các điểm để gán trong phạm vi 3 * 3 của điểm [10]; Tiến hành xử lý ăn mòn cho hình ảnh. Lấy giá trị nhỏ nhất của các giá trị pixel của tất cả các điểm để gán trong vùng lân cận 3 * 3 của điểm [10].
+Trong ảnh được phân đoạn, vùng gan sẽ tạo ra "trống". Thông thường nó được gây ra bởi tiếng ồn mạnh, và nó sẽ ảnh hưởng đến kết quả của phân đoạn, và nó cũng sẽ có tác động đáng kể đến phân đoạn chuỗi tiếp theo và tái tạo 3-d [1]. Để tránh hiện tượng này, trước tiên giấy này đổ đầy "rỗng" thông qua việc mở rộng, sau đó loại bỏ phần mở rộng cạnh mặc dù bị ăn mòn. Biểu đồ dòng chảy của việc lấp đầy hình ảnh thông qua việc mở rộng và ăn mòn được thể hiện trong Hình 1.
